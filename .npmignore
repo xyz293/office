@@ -1,0 +1,32 @@
+# 源代码目录
+src/
+public/
+
+# 开发相关文件
+*.config.js
+*.config.ts
+vite.config.ts
+tsconfig*.json
+eslint.config.js
+
+# 开发依赖和工具
+node_modules/
+.git/
+.gitignore
+.vscode/
+.idea/
+*.log
+
+# 构建产物（虽然package.json中files字段已指定，但这里确保排除）
+# dist/  # 注意：dist需要发布，所以不排除
+
+# 文档和示例
+demos/
+# README.md 保留，因为通常需要随包发布
+
+# 其他
+.DS_Store
+*.local
+yarn.lock
+package-lock.json
+
